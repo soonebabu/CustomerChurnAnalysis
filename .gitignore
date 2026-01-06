@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyc
+.python-version
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Data files
+*.csv
+*.pkl
+*.pickle
+*.model
+
+# Outputs
+models/
+reports/
+
+# OS
+.DS_Store
+Thumbs.db
